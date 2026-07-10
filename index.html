@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Fitness Club</title>
+  <meta name="description" content="Премиальный фитнес-клуб с персональными тренировками, групповыми программами и современным wellness-подходом.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#hero" aria-label="Apex Fitness Club">
+          <span class="brand__mark">A</span>
+          <span class="brand__name">Apex Fitness</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" aria-label="Главная навигация">
+          <a href="#programs">Программы</a>
+          <a href="#trainers">Тренеры</a>
+          <a href="#pricing">Цены</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#booking">Запись</a>
+        </nav>
+
+        <a class="header-cta" href="#booking">Узнать стоимость</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <div class="eyebrow">
+              <span class="eyebrow__dot"></span>
+              <span>Premium fitness experience</span>
+            </div>
+            <h1>Фитнес-клуб нового уровня для силы, формы и энергии.</h1>
+            <p class="hero-copy__text">
+              Персональные тренировки, функциональный зал, групповые форматы и wellness-зоны в эстетике современного premium-club.
+            </p>
+            <div class="hero-actions">
+              <a class="button button--primary" href="#booking">Записаться на тренировку</a>
+              <a class="button button--ghost" href="#programs">Смотреть программы</a>
+            </div>
+            <div class="hero-stats">
+              <article class="stat-card">
+                <strong data-counter="1200">0</strong>
+                <span>кв. м пространства</span>
+              </article>
+              <article class="stat-card">
+                <strong data-counter="18">0</strong>
+                <span>тренеров в команде</span>
+              </article>
+              <article class="stat-card">
+                <strong data-counter="42">0</strong>
+                <span>программы и формата</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" data-parallax>
+            <div class="hero-visual__main">
+              <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80" alt="Тренировка в современном фитнес-клубе">
+              <div class="hero-visual__overlay">
+                <span>Group Strength</span>
+                <strong>Силовые и функциональные тренировки</strong>
+              </div>
+            </div>
+
+            <div class="hero-visual__stack">
+              <article class="mini-card">
+                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="Секция онлайн-занятий">
+                <span>Онлайн-тренировки</span>
+              </article>
+              <article class="mini-card">
+                <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=900&q=80" alt="Функциональный тренинг">
+                <span>Функциональный зал</span>
+              </article>
+              <article class="mini-card">
+                <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=900&q=80" alt="Wellness зона">
+                <span>Recovery & Wellness</span>
+              </article>
+              <article class="mini-card">
+                <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=900&q=80" alt="Силовой тренинг">
+                <span>Персональный коучинг</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="programs">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-heading__eyebrow">Программы тренировок</span>
+            <h2>Под любые цели и уровень подготовки.</h2>
+            <p>От интенсивного жиросжигания до мягкого восстановления и развития гибкости.</p>
+          </div>
+
+          <div class="program-grid">
+            <article class="program-card reveal">
+              <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000&q=80" alt="Силовые тренировки">
+              <div class="program-card__body">
+                <h3>Сила и рельеф</h3>
+                <p>Программы для набора мышечной массы, повышения силовых показателей и устойчивой формы.</p>
+                <a href="#booking">Подробнее</a>
+              </div>
+            </article>
+            <article class="program-card reveal">
+              <img src="https://images.unsplash.com/photo-1518611507436-f9221403cca2?auto=format&fit=crop&w=1000&q=80" alt="Йога и mobility">
+              <div class="program-card__body">
+                <h3>Mobility & Yoga</h3>
+                <p>Мягкие практики для гибкости, осанки, восстановления и снижения уровня стресса.</p>
+                <a href="#booking">Подробнее</a>
+              </div>
+            </article>
+            <article class="program-card reveal">
+              <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1000&q=80" alt="HIIT тренировки">
+              <div class="program-card__body">
+                <h3>HIIT Performance</h3>
+                <p>Интервальные тренировки для быстрого прогресса, выносливости и жиросжигания.</p>
+                <a href="#booking">Подробнее</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="trainers">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-heading__eyebrow">Наши тренеры</span>
+            <h2>Команда, которая ведёт к результату.</h2>
+            <p>Персональные планы, контроль техники и поддержка на каждом этапе.</p>
+          </div>
+
+          <div class="trainer-grid">
+            <article class="trainer-card reveal">
+              <img src="https://images.unsplash.com/photo-1517344368193-41552b6ad3f5?auto=format&fit=crop&w=900&q=80" alt="Тренер Максим">
+              <div>
+                <h3>Максим Левин</h3>
+                <span>Strength & Functional</span>
+                <p>12 лет опыта, подготовка к соревнованиям, силовая атлетика и функциональный тренинг.</p>
+              </div>
+            </article>
+            <article class="trainer-card reveal">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=80" alt="Тренер Анна">
+              <div>
+                <h3>Анна Ветрова</h3>
+                <span>Yoga & Recovery</span>
+                <p>8 лет опыта. Работа с осанкой, гибкостью, дыханием и восстановлением после нагрузок.</p>
+              </div>
+            </article>
+            <article class="trainer-card reveal">
+              <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=900&q=80" alt="Тренер Дмитрий">
+              <div>
+                <h3>Дмитрий Орлов</h3>
+                <span>Body Composition</span>
+                <p>Специализация на снижении процента жира, коррекции питания и устойчивом прогрессе.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="pricing">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-heading__eyebrow">Цены и абонементы</span>
+            <h2>Гибкие тарифы для старта и регулярных тренировок.</h2>
+            <p>Выберите формат, который соответствует вашему ритму жизни и целям.</p>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="pricing-card reveal">
+              <span class="pricing-card__tag">Start</span>
+              <h3>Базовый</h3>
+              <strong>4 900 ₽ <small>/ мес</small></strong>
+              <ul>
+                <li>Доступ в тренажёрный зал</li>
+                <li>1 вводная консультация</li>
+                <li>Мобильное приложение клуба</li>
+              </ul>
+              <a class="button button--ghost" href="#booking">Купить</a>
+            </article>
+            <article class="pricing-card pricing-card--featured reveal">
+              <span class="pricing-card__tag">Popular</span>
+              <h3>Оптимум</h3>
+              <strong>8 900 ₽ <small>/ мес</small></strong>
+              <ul>
+                <li>Зал + групповые программы</li>
+                <li>2 персональные сессии</li>
+                <li>Recovery-зона и сауна</li>
+              </ul>
+              <a class="button button--primary" href="#booking">Купить</a>
+            </article>
+            <article class="pricing-card reveal">
+              <span class="pricing-card__tag">Elite</span>
+              <h3>Премиум</h3>
+              <strong>15 900 ₽ <small>/ мес</small></strong>
+              <ul>
+                <li>Все зоны клуба 24/7</li>
+                <li>Персональный тренер</li>
+                <li>Wellness-пакет и приоритетные слоты</li>
+              </ul>
+              <a class="button button--ghost" href="#booking">Купить</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reviews">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-heading__eyebrow">Отзывы клиентов</span>
+            <h2>Люди, которые уже тренируются с нами.</h2>
+            <p>Результаты, комфорт и атмосфера, к которой хочется возвращаться.</p>
+          </div>
+
+          <div class="review-grid">
+            <article class="review-card reveal">
+              <div class="review-card__top">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80" alt="Клиентка Мария">
+                <div>
+                  <h3>Мария, 32</h3>
+                  <span>Минус 8 кг за 4 месяца</span>
+                </div>
+              </div>
+              <p>Впервые смогла держать режим без стресса. Очень удобный сервис, грамотные тренеры и приятная атмосфера.</p>
+            </article>
+            <article class="review-card reveal">
+              <div class="review-card__top">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80" alt="Клиент Илья">
+                <div>
+                  <h3>Илья, 28</h3>
+                  <span>Сила и выносливость</span>
+                </div>
+              </div>
+              <p>Нравится премиальный подход: мало шума, много внимания к технике и прогрессу. Видимый результат быстро.</p>
+            </article>
+            <article class="review-card reveal">
+              <div class="review-card__top">
+                <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=400&q=80" alt="Клиентка Ольга">
+                <div>
+                  <h3>Ольга, 41</h3>
+                  <span>Восстановление после травмы</span>
+                </div>
+              </div>
+              <p>Подобрали спокойную программу, адаптировали под мои ограничения. Очень бережный и профессиональный подход.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--booking" id="booking">
+        <div class="container booking-grid">
+          <div class="booking-copy reveal">
+            <span class="section-heading__eyebrow">Форма записи</span>
+            <h2>Оставьте заявку, и мы подберём программу под ваши цели.</h2>
+            <p>Перезвоним, уточним пожелания и предложим оптимальный формат тренировки или абонемента.</p>
+            <div class="booking-note">
+              <strong>Ответ в течение 15 минут</strong>
+              <span>в рабочее время клуба</span>
+            </div>
+          </div>
+
+          <form class="booking-form reveal" id="booking-form" novalidate>
+            <label>
+              <span>Имя</span>
+              <input type="text" name="name" id="name" placeholder="Ваше имя">
+            </label>
+            <label>
+              <span>Телефон</span>
+              <input type="tel" name="phone" id="phone" placeholder="+7 (___) ___-__-__">
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" id="email" placeholder="mail@example.com">
+            </label>
+            <label>
+              <span>Выбор программы</span>
+              <select name="program" id="program">
+                <option value="">Выберите программу</option>
+                <option>Сила и рельеф</option>
+                <option>Mobility & Yoga</option>
+                <option>HIIT Performance</option>
+                <option>Персональные тренировки</option>
+              </select>
+            </label>
+            <button class="button button--primary button--full" type="submit">Отправить заявку</button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand brand--footer" href="#hero">
+            <span class="brand__mark">A</span>
+            <span class="brand__name">Apex Fitness</span>
+          </a>
+          <p>Премиальный фитнес-клуб с персональным подходом, современным залом и wellness-сервисом.</p>
+        </div>
+        <div>
+          <h3>Контакты</h3>
+          <ul>
+            <li>Москва, ул. Премиальная, 18</li>
+            <li>+7 (999) 123-45-67</li>
+            <li>hello@apexfitness.ru</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Ссылки</h3>
+          <ul>
+            <li><a href="#programs">Программы</a></li>
+            <li><a href="#trainers">Тренеры</a></li>
+            <li><a href="#pricing">Цены</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
